@@ -1,0 +1,117 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny catch-all rule
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string &&
+        id.size() >= 1 &&
+        id.size() <= 128 &&
+        id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidPulseEvent(pulse) {
+      return pulse is map &&
+        pulse.keys().hasAll(['startMs', 'durationMs', 'colorArgb', 'intensity', 'style']) &&
+        pulse.keys().hasOnly(['startMs', 'durationMs', 'colorArgb', 'intensity', 'style']) &&
+        pulse.startMs is int &&
+        pulse.startMs >= 0 &&
+        pulse.startMs <= 60000 &&
+        pulse.durationMs is int &&
+        pulse.durationMs >= 30 &&
+        pulse.durationMs <= 15000 &&
+        pulse.colorArgb is int &&
+        pulse.intensity is number &&
+        pulse.intensity >= 0.1 &&
+        pulse.intensity <= 1.0 &&
+        pulse.style is string &&
+        pulse.style in ['FLASH', 'PULSE', 'WAVE', 'SPARK'];
+    }
+
+    function isValidCustomPattern(data) {
+      return data.keys().hasAll([
+          'userId',
+          'name',
+          'durationMs',
+          'loopPlayback',
+          'tempoMultiplier',
+          'pulses',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'userId',
+          'name',
+          'durationMs',
+          'loopPlayback',
+          'tempoMultiplier',
+          'pulses',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.userId is string &&
+        data.userId == request.auth.uid &&
+        data.name is string &&
+        data.name.size() >= 1 &&
+        data.name.size() <= 60 &&
+        data.durationMs is int &&
+        data.durationMs >= 500 &&
+        data.durationMs <= 60000 &&
+        data.loopPlayback is bool &&
+        data.tempoMultiplier is number &&
+        data.tempoMultiplier >= 0.25 &&
+        data.tempoMultiplier <= 3.0 &&
+        data.pulses is list &&
+        data.pulses.size() >= 1 &&
+        data.pulses.size() <= 120 &&
+        isValidPulseEvent(data.pulses[0]) &&
+        data.createdAt is timestamp &&
+        data.createdAt <= request.time &&
+        data.updatedAt is timestamp &&
+        data.updatedAt <= request.time;
+    }
+
+    match /users/{userId}/custom_patterns/{patternId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(patternId);
+      allow create: if isOwner(userId) &&
+        isValidId(patternId) &&
+        isValidCustomPattern(incoming()) &&
+        incoming().userId == userId;
+      allow update: if isOwner(userId) &&
+        isValidId(patternId) &&
+        isValidCustomPattern(incoming()) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'name',
+          'durationMs',
+          'loopPlayback',
+          'tempoMultiplier',
+          'pulses',
+          'updatedAt'
+        ]);
+      allow delete: if isOwner(userId) && isValidId(patternId);
+    }
+  }
+}

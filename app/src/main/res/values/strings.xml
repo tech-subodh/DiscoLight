@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Disco Lights</string>
+    <string name="home_subtitle">AMOLED VISUALIZER &amp; STROBE</string>
+
+    <!-- 12 Dashboard Modes -->
+    <string name="mode_strobe">Strobe</string>
+    <string name="mode_strobe_sub">Color Flash</string>
+    <string name="mode_dj_light">DJ Light</string>
+    <string name="mode_dj_light_sub">Club Rig</string>
+    <string name="dj_light_scene_hint">Tap to switch DJ rig scene</string>
+    <string name="mode_party_light">Party Light</string>
+    <string name="mode_party_light_sub">Party Bulb</string>
+    <string name="party_light_scene_hint">Tap to switch party light scene</string>
+    <string name="mode_rainbow">Rainbow</string>
+    <string name="mode_rainbow_sub">Gradient</string>
+    <string name="mode_eclipse">Eclipse</string>
+    <string name="mode_eclipse_sub">Pulse</string>
+    <string name="mode_special_fx">Special FX</string>
+    <string name="mode_special_fx_sub">Starfield</string>
+    <string name="mode_rave">RAVE</string>
+    <string name="mode_rave_sub">Radial Beams</string>
+    <string name="mode_spectrum">SPECTRUM</string>
+    <string name="mode_spectrum_sub">Equalizer</string>
+    <string name="mode_grad">GRAD</string>
+    <string name="mode_grad_sub">Spiral</string>
+    <string name="mode_tiles">TILES</string>
+    <string name="mode_tiles_sub">3D Grid</string>
+    <string name="mode_shake">SHAKE</string>
+    <string name="mode_shake_sub">Motion Flash</string>
+    <string name="mode_sync">SYNC</string>
+    <string name="mode_sync_sub">Multi-Device</string>
+    <string name="mode_siren">SIREN</string>
+    <string name="mode_siren_sub">Alarm &amp; Mic</string>
+    <string name="mode_options">OPTIONS</string>
+    <string name="mode_options_sub">Settings</string>
+
+    <!-- Special FX Sub-Modes -->
+    <string name="fx_starfield">Starfield</string>
+    <string name="fx_fractal_tunnel">Fractal Tunnel</string>
+    <string name="fx_disco_ball_color">Disco Ball (Colorful)</string>
+    <string name="fx_disco_ball_mono">Disco Ball (Monochrome)</string>
+    <string name="fx_lasers">Lasers</string>
+    <string name="fx_fireworks">Fireworks</string>
+
+    <!-- Siren Sub-Modes -->
+    <string name="siren_police">Police Siren</string>
+    <string name="siren_emergency">Emergency Strobe</string>
+    <string name="siren_warning">Warning / Hazard</string>
+    <string name="siren_biohazard">Biohazard</string>
+    <string name="siren_fire">Fire / Campfire</string>
+    <string name="siren_megaphone">Megaphone</string>
+
+    <!-- Megaphone -->
+    <string name="megaphone_title">Megaphone Mode</string>
+    <string name="megaphone_desc">Speaks back after a brief pause to prevent echo</string>
+    <string name="megaphone_noise_suppression">Additional Noise Suppression</string>
+    <string name="megaphone_aggressiveness">Aggressiveness</string>
+    <string name="megaphone_listening">Listening for voice…</string>
+    <string name="megaphone_capturing">Recording phrase…</string>
+    <string name="megaphone_playing">Broadcasting…</string>
+    <string name="megaphone_off">Tap ON to start megaphone</string>
+
+    <!-- Shake Mode -->
+    <string name="shake_title">SHAKE TO FLASH</string>
+    <string name="shake_subtitle">Shake your phone for instant strobe, torch &amp; vibration</string>
+    <string name="shake_simulate">Tap to Simulate Shake</string>
+    <string name="shake_calibrate">Calibrate Sensor</string>
+
+    <!-- Sync / Party Room Mode -->
+    <string name="sync_title">Party Room</string>
+    <string name="sync_pattern_label">Synced Screen Light Effect</string>
+    <string name="sync_led_label">Synced Camera LED Flashlight</string>
+    <string name="sync_led_desc">Fire every connected phone’s camera LED flashlight simultaneously with screen effects</string>
+    <string name="sync_play_music">Play music when Party Room starts</string>
+    <string name="sync_tab_nearby">Nearby Party Room</string>
+    <string name="sync_tab_manual">Manual</string>
+    <string name="sync_tab_wifi">Wi-Fi</string>
+    <string name="sync_tab_signal">Signal</string>
+    <string name="sync_room_name">Party Room Name</string>
+    <string name="sync_room_code">Room Code</string>
+    <string name="sync_start">START PARTY ROOM</string>
+    <string name="sync_nearby_host">Create Room</string>
+    <string name="sync_nearby_join">Join Room</string>
+    <string name="sync_nearby_stop">Leave Room</string>
+    <string name="sync_nearby_connect">Join</string>
+    <string name="sync_flash_all">FLASH ALL</string>
+    <string name="cd_sync_flash_all">Trigger simultaneous screen and LED flash across all devices in Party Room</string>
+    <string name="cd_sync_cycle_led">Cycle synchronized LED flashlight pattern</string>
+
+    <!-- Random Colors Modal -->
+    <string name="colors_modal_title">Random Colors</string>
+    <string name="colors_use_all_shades">Use all shades</string>
+    <string name="colors_alternate_lr">Alternate colors (left, right)</string>
+    <string name="colors_strobe_multicolor">Multi-color strobe flash</string>
+    <string name="strobe_multicolor_pill">MULTI-COLOR</string>
+    <string name="strobe_singlecolor_pill">SINGLE COLOR</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Options Screen -->
+    <string name="options_title">OPTIONS</string>
+    <string name="options_audio_input">Audio Input Source</string>
+    <string name="options_audio_mic">Always use the microphone</string>
+    <string name="options_audio_player">Music player only</string>
+    <string name="options_audio_auto">Always On (Auto Speed)</string>
+    <string name="options_master_mic">Enable Microphone Control in All Modes</string>
+    <string name="options_master_mic_desc">Shows live Mic ON/OFF button in every visualizer bottom bar</string>
+    <string name="options_display_controls">Display &amp; Controls</string>
+    <string name="options_low_brightness">Low brightness</string>
+    <string name="options_low_brightness_desc">Dims active light shows (OFF = automatic 100% peak brightness)</string>
+    <string name="options_rotate_screen">Rotate screen</string>
+    <string name="options_hide_nav">Hide navigation buttons</string>
+    <string name="options_invisible_buttons">Invisible buttons</string>
+    <string name="options_invisible_buttons_desc">Auto-hide bottom controls until screen is tapped</string>
+    <string name="options_screen_lock">Screen lock button</string>
+    <string name="options_player_controls">Player control buttons</string>
+    <string name="options_keep_awake">Continue working / Keep screen awake</string>
+    <string name="options_vibration_everywhere">Vibration Everywhere</string>
+    <string name="options_haptics_section">Rhythm-Synced Haptic Feedback</string>
+    <string name="options_rhythm_haptics_title">Sync Haptics to Strobe &amp; Music</string>
+    <string name="options_rhythm_haptics_desc">Feel tactile vibration pulses synchronized with strobe flashes and live music visualizer rhythms</string>
+    <string name="options_haptic_sync_source">Rhythm Sync Source</string>
+    <string name="options_haptic_strength">Haptic Strength</string>
+    <string name="options_haptic_hint">Tap Vibration in any visualizer to toggle ON/OFF · Long-press to cycle patterns live</string>
+    <string name="options_beat_section">Beat Detection Sensitivity</string>
+    <string name="options_beat_desc">Calibrates how aggressively lights react to audio peaks and frequency bands</string>
+    <string name="options_beat_aggression">Peak Aggression</string>
+    <string name="options_beat_freq_balance">Frequency Focus (Bass vs Treble)</string>
+    <string name="options_bpm_sync_title">Mic BPM Auto-Sync Strobe</string>
+    <string name="options_bpm_sync_desc">Analyze ambient music via microphone and lock strobe flash frequency to detected BPM</string>
+    <string name="options_bpm_subdivision_label">Strobe BPM Multiplier</string>
+    <string name="cd_strobe_bpm_sync">Toggle Microphone BPM Auto-Sync</string>
+    <string name="cd_strobe_bpm_multiplier">Cycle Strobe BPM Multiplier</string>
+    <string name="options_palette_section">Color Palette</string>
+    <string name="options_palette_desc">Updates the default neon color set across all visualizer modes</string>
+    <string name="options_large_palette">Large palette</string>
+    <string name="options_large_palette_desc">Expands available colors in the Random Colors modal</string>
+    <string name="options_pick_music">Load Local Audio Track (MP3 / WAV)</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back">Back to Home</string>
+    <string name="cd_next_fx">Next Special Effect</string>
+    <string name="cd_settings">Open Options</string>
+    <string name="cd_mic_toggle">Toggle Live Microphone Beat Sync</string>
+    <string name="cd_vibe_toggle">Toggle Beat Vibration</string>
+    <string name="cd_torch_toggle">Toggle Camera Flashlight Strobe</string>
+    <string name="cd_speed_down">Decrease Speed or Sensitivity</string>
+    <string name="cd_speed_up">Increase Speed or Sensitivity</string>
+    <string name="cd_prev_track">Previous Track</string>
+    <string name="cd_play_pause">Play or Pause Music</string>
+    <string name="cd_next_track">Next Track</string>
+    <string name="cd_lock_screen">Toggle Screen Lock</string>
+    <string name="cd_upload_audio">Pick Local Audio File</string>
+    <string name="cd_voice_command">Voice Command</string>
+    <string name="voice_hint">Say “Hey Disco, enable Strobe”</string>
+
+    <!-- Pattern Lab Custom Light Pulsation Editor -->
+    <string name="mode_pattern_editor">Pattern Lab</string>
+    <string name="mode_pattern_editor_sub">Custom Editor</string>
+    <string name="pattern_lab_title">Pattern Lab</string>
+    <string name="pattern_auth_title">Save Your Custom Light Shows</string>
+    <string name="pattern_auth_desc">Sign in with Google to record touch-driven light pulsation patterns and sync your custom library across devices.</string>
+    <string name="cd_pattern_new">New Custom Pattern</string>
+    <string name="cd_sign_out">Sign Out</string>
+    <string name="cd_pattern_undo">Undo Last Pulse</string>
+    <string name="cd_pattern_clear">Clear All Pulses</string>
+    <string name="cd_pattern_edit">Edit Pattern</string>
+    <string name="cd_pattern_delete">Delete Pattern</string>
+    <string name="cd_pattern_restart">Restart Pattern</string>
+    <string name="cd_pattern_loop">Toggle Loop Playback</string>
+
+    <!-- SOS Emergency Strobe Override -->
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_override_badge">EMERGENCY SOS OVERRIDE</string>
+    <string name="sos_led_active">LED FLASHLIGHT ACTIVE</string>
+    <string name="sos_screen_only">SCREEN BEACON · NO LED FLASH</string>
+    <string name="sos_suspended_desc">Visualizer effects suspended · International Morse (··· --- ···)</string>
+    <string name="sos_screen_beacon_on">SCREEN BEACON: ON</string>
+    <string name="sos_led_only_mode">LED FLASH ONLY (BLACK SCREEN)</string>
+    <string name="sos_stop_resume">STOP SOS &amp; RESUME</string>
+    <string name="cd_sos_trigger">Activate Emergency SOS LED Flashlight Strobe</string>
+    <string name="cd_sos_stop">Stop Emergency SOS Strobe</string>
+    <string name="cd_sos_screen_beacon">Toggle Emergency Screen Beacon</string>
+
+    <!-- Preset Light Patterns Menu -->
+    <string name="presets_strip_title">Quick Presets</string>
+    <string name="presets_all_button">All Presets</string>
+    <string name="presets_menu_title">Preset Light Patterns</string>
+    <string name="presets_menu_subtitle">Tap any scene to switch instantly</string>
+    <string name="cd_open_preset_menu">Open Preset Light Patterns Menu</string>
+    <string name="cd_close_preset_menu">Close Preset Light Patterns Menu</string>
+    <string name="cd_prev_preset">Previous Preset Light Pattern</string>
+    <string name="cd_next_preset">Next Preset Light Pattern</string>
+
+    <!-- Microphone Input Sensitivity Slider -->
+    <string name="mic_sensitivity_title">Microphone Input Sensitivity</string>
+    <string name="mic_sensitivity_short">MIC GAIN</string>
+    <string name="mic_sensitivity_desc">Fine-tune mic pre-amp gain for quiet rooms or loud clubs without clipping</string>
+    <string name="mic_env_loud">Loud Club</string>
+    <string name="mic_env_normal">Normal Room</string>
+    <string name="mic_env_quiet">Quiet Space</string>
+    <string name="mic_scale_loud">LOUD (CLUB)</string>
+    <string name="mic_scale_balanced">BALANCED</string>
+    <string name="mic_scale_quiet">QUIET (BOOST)</string>
+    <string name="cd_mic_sensitivity_slider">Adjust Microphone Input Sensitivity</string>
+    <string name="cd_mic_sensitivity_toggle">Toggle Microphone Sensitivity Slider</string>
+
+    <!-- Visualizer Shape Switcher -->
+    <string name="visualizer_shape_title">Visualizer Shape</string>
+    <string name="visualizer_shape_subtitle">Switch screen light geometry in real time</string>
+    <string name="visualizer_shape_label">SHAPE</string>
+    <string name="options_shape_section">Visualizer Shape</string>
+    <string name="options_shape_desc">Transform screen light effects into Circle Wave, Vertical Bars, Particle Burst, and more</string>
+    <string name="cd_open_shape_menu">Open Visualizer Shape Selector</string>
+    <string name="cd_prev_shape">Previous Visualizer Shape</string>
+    <string name="cd_next_shape">Next Visualizer Shape</string>
+    <string name="cd_close_shape_menu">Close Visualizer Shape Selector</string>
+
+    <!-- Rear Camera Flashlight Frequency Strobe -->
+    <string name="flashlight_strobe_prefix">LED STROBE</string>
+    <string name="cd_flashlight_strobe_badge">Rear camera flashlight hardware strobe status, tap to stop</string>
+
+    <!-- High-Intensity DJ Soundboard -->
+    <string name="soundboard_title">DJ SOUNDBOARD</string>
+    <string name="soundboard_subtitle">TAP TO BLAST · LONG-PRESS TO LOOP</string>
+    <string name="soundboard_loading">Warming up speaker SFX…</string>
+    <string name="soundboard_tap_hint">READY · LAYER MULTIPLE SFX LIVE</string>
+    <string name="soundboard_stop_all">STOP ALL</string>
+    <string name="soundboard_quick_title">Quick DJ Soundboard</string>
+    <string name="soundboard_quick_subtitle">Tap to blast over live lights · Long-press to loop</string>
+    <string name="soundboard_sfx_pill">SFX</string>
+    <string name="cd_soundboard_volume">Adjust Soundboard Speaker Volume</string>
+    <string name="cd_soundboard_stop_all">Stop All Playing Sound Effects</string>
+    <string name="cd_open_soundboard">Open Quick Soundboard</string>
+    <string name="cd_close_soundboard">Close Quick Soundboard</string>
+
+    <!-- 60 FPS Microphone-Reactive Dynamic Shapes Visualizer -->
+    <string name="mic_visualizer_title">Mic Shapes</string>
+    <string name="mic_visualizer_live_fps">MIC LIVE · %1$d FPS</string>
+    <string name="mic_visualizer_enable_cta">TAP TO ENABLE LIVE MIC</string>
+    <string name="cd_mic_visualizer_live_badge">Live microphone visualizer active, tap to pause microphone</string>
+    <string name="cd_mic_visualizer_enable_mic">Enable live microphone input for music visualizer</string>
+</resources>

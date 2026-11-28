@@ -1,0 +1,6 @@
+{
+  "name": "Disco Lights",
+  "description": "High-brightness AMOLED disco lights, 60 FPS music visualizer, rear LED beat strobe, shake flash, siren & megaphone, and multi-device party sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

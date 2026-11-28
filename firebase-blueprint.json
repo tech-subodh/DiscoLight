@@ -1,0 +1,93 @@
+{
+  "entities": {
+    "CustomLightPattern": {
+      "title": "CustomLightPattern",
+      "description": "A user-recorded custom light pulsation sequence captured from screen touches.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the pattern owner."
+        },
+        "name": {
+          "type": "string",
+          "description": "User-chosen display title for the custom light pattern (1 to 60 characters)."
+        },
+        "durationMs": {
+          "type": "integer",
+          "description": "Total pattern timeline length in milliseconds (500 to 60000)."
+        },
+        "loopPlayback": {
+          "type": "boolean",
+          "description": "Whether playback repeats continuously after reaching durationMs."
+        },
+        "tempoMultiplier": {
+          "type": "number",
+          "description": "Playback speed multiplier (0.25 to 3.0)."
+        },
+        "pulses": {
+          "type": "array",
+          "description": "Ordered list of 1 to 120 recorded light pulsation events.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "startMs": {
+                "type": "integer",
+                "description": "Offset from pattern start in milliseconds (0 to 60000)."
+              },
+              "durationMs": {
+                "type": "integer",
+                "description": "Length of the light pulse in milliseconds (30 to 15000)."
+              },
+              "colorArgb": {
+                "type": "integer",
+                "description": "Packed 32-bit ARGB color stored as signed 64-bit integer."
+              },
+              "intensity": {
+                "type": "number",
+                "description": "Peak luminance intensity from 0.1 to 1.0."
+              },
+              "style": {
+                "type": "string",
+                "description": "Pulse render style: FLASH, PULSE, WAVE, or SPARK."
+              }
+            },
+            "required": [
+              "startMs",
+              "durationMs",
+              "colorArgb",
+              "intensity",
+              "style"
+            ]
+          }
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server timestamp when the pattern was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the pattern was last modified."
+        }
+      },
+      "required": [
+        "userId",
+        "name",
+        "durationMs",
+        "loopPlayback",
+        "tempoMultiplier",
+        "pulses",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/custom_patterns/{patternId}": {
+      "schema": "CustomLightPattern",
+      "description": "Private user-scoped collection storing custom recorded light pulsation patterns."
+    }
+  }
+}
